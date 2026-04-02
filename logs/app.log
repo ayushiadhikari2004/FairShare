@@ -1,0 +1,382 @@
+2026-03-30T07:15:17.894Z | INFO   | Server started in PORT | 3001
+2026-03-30T07:15:20.934Z | INFO   | DB Connection Established
+2026-03-30T07:15:48.642Z | INFO   | API HIT : [POST] /api/users/v1/login | {"emailId":"ayushiadhikai14@gmail.com","password":"thankyuou","remember":true}
+2026-03-30T07:15:48.800Z | ERROR  | URL : /api/users/v1/login | staus : 401 | message: Invalid email Id or Password ! Error: Invalid email Id or Password !
+    at exports.userLogin (/home/ayushi_hp/Downloads/SplitApp-main/components/user.js:66:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-03-30T07:16:12.899Z | INFO   | API HIT : [POST] /api/users/v1/register | {"firstName":"ayushi","lastName":"adhikari","emailId":"ayushiadhikai14@gmail.com","password":"ayushi@2004","remember":true}
+2026-03-30T07:16:13.331Z | INFO   | API HIT : [POST] /api/users/v1/login | {"firstName":"ayushi","lastName":"adhikari","emailId":"ayushiadhikai14@gmail.com","password":"ayushi@2004","remember":true}
+2026-03-30T07:16:14.338Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:16:14.498Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2026-03-30T07:16:14.624Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:16:19.952Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:16:21.782Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2026-03-30T07:16:43.248Z | INFO   | API HIT : [POST] /api/group/v1/add | {"groupName":"104","groupDescription":"","groupCurrency":"INR","groupCategory":"Home","groupMembers":["ayushiadhikai14@gmail.com"],"groupOwner":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:16:44.562Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:16:44.629Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:16:44.853Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2026-03-30T07:16:51.393Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2026-03-30T07:16:51.630Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:17:02.933Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2026-03-30T07:17:05.566Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:17:09.316Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:17:09.455Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:17:09.632Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2026-03-30T07:17:12.408Z | INFO   | API HIT : [POST] /api/group/v1/settlement | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:17:20.397Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2026-03-30T07:17:20.595Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:17:23.392Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:17:23.543Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:17:23.766Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2026-03-30T07:17:40.228Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:17:40.454Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2026-03-30T07:17:40.473Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:17:40.814Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:17:40.823Z | INFO   | API HIT : [POST] /api/expense/v1/user/monthlyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:17:40.827Z | INFO   | API HIT : [POST] /api/expense/v1/user/categoryExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:17:40.830Z | INFO   | API HIT : [POST] /api/expense/v1/user/recent | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:17:40.834Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:17:40.937Z | INFO   | API HIT : [POST] /api/expense/v1/user/dailyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:17:41.739Z | ERROR  | URL : /api/expense/v1/user/recent | staus : 400 | message: No expense present for the user
+2026-03-30T07:17:49.144Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:17:54.967Z | INFO   | API HIT : [POST] /api/users/v1/view | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:17:58.526Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:17:58.683Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2026-03-30T07:17:58.696Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:17:59.029Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:17:59.033Z | INFO   | API HIT : [POST] /api/expense/v1/user/monthlyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:17:59.035Z | INFO   | API HIT : [POST] /api/expense/v1/user/categoryExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:17:59.045Z | INFO   | API HIT : [POST] /api/expense/v1/user/recent | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:17:59.048Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:17:59.361Z | ERROR  | URL : /api/expense/v1/user/recent | staus : 400 | message: No expense present for the user
+2026-03-30T07:17:59.378Z | INFO   | API HIT : [POST] /api/expense/v1/user/dailyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:18:02.728Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:18:05.308Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:18:05.455Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:18:05.575Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2026-03-30T07:18:08.935Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:18:26.302Z | INFO   | API HIT : [POST] /api/expense/v1/add | {"expenseName":"grocery","expenseDescription":"","expenseAmount":1000,"expenseCategory":"Food & drink","expenseDate":"2026-03-30T07:18:08.598Z","expenseMembers":["ayushiadhikai14@gmail.com"],"expenseOwner":"ayushiadhikai14@gmail.com","groupId":"69ca235b8958a501d074664f","expenseType":"Cash"}
+2026-03-30T07:18:27.379Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:18:27.528Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:18:27.637Z | INFO   | API HIT : [POST] /api/expense/v1/group/categoryExp | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:18:27.643Z | INFO   | API HIT : [POST] /api/expense/v1/group/monthlyExp | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:18:27.731Z | INFO   | API HIT : [POST] /api/expense/v1/group/dailyExp | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:18:37.651Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:18:39.834Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2026-03-30T07:34:16.151Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2026-03-30T07:37:59.597Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2026-03-30T07:42:23.338Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2026-03-30T07:45:50.559Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2026-03-30T07:46:16.915Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:46:18.991Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:46:19.209Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:46:19.494Z | INFO   | API HIT : [POST] /api/expense/v1/group/categoryExp | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:46:19.495Z | INFO   | API HIT : [POST] /api/expense/v1/group/monthlyExp | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:46:20.449Z | INFO   | API HIT : [POST] /api/expense/v1/group/dailyExp | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:46:23.261Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2026-03-30T07:46:23.509Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:46:35.892Z | INFO   | API HIT : [POST] /api/group/v1/edit | {"groupName":"104","groupDescription":"","groupCurrency":"INR","groupCategory":"Home","groupOwner":"ayushiadhikai14@gmail.com","groupMembers":["ayushiadhikai14@gmail.com","adhikariayushi7@gmail.com"],"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:46:36.400Z | ERROR  | URL : /api/group/v1/edit | staus : 400 | message: Invalid member id
+2026-03-30T07:46:55.071Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:46:55.253Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:46:55.741Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:46:55.743Z | INFO   | API HIT : [POST] /api/expense/v1/user/monthlyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:46:55.748Z | INFO   | API HIT : [POST] /api/expense/v1/user/categoryExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:46:55.776Z | INFO   | API HIT : [POST] /api/expense/v1/user/recent | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:46:55.779Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:46:55.867Z | INFO   | API HIT : [POST] /api/expense/v1/user/dailyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:57:43.533Z | INFO   | Server started in PORT | 3001
+2026-03-30T07:57:44.962Z | INFO   | DB Connection Established
+2026-03-30T07:57:45.628Z | INFO   | API HIT : [GET] /main.7bfcb87e7fe252408bb7.hot-update.json | {}
+2026-03-30T07:57:45.629Z | ERROR  | [Invalid Route] /main.7bfcb87e7fe252408bb7.hot-update.json
+2026-03-30T07:57:48.339Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:57:48.525Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:57:48.787Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:57:48.794Z | INFO   | API HIT : [POST] /api/expense/v1/user/monthlyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:57:48.799Z | INFO   | API HIT : [POST] /api/expense/v1/user/categoryExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:57:48.805Z | INFO   | API HIT : [POST] /api/expense/v1/user/recent | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:57:48.809Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:57:48.918Z | INFO   | API HIT : [POST] /api/expense/v1/user/dailyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:57:49.432Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:57:49.765Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:57:50.095Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:57:50.098Z | INFO   | API HIT : [POST] /api/expense/v1/user/monthlyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:57:50.105Z | INFO   | API HIT : [POST] /api/expense/v1/user/categoryExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:57:50.107Z | INFO   | API HIT : [POST] /api/expense/v1/user/recent | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:57:50.110Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T07:57:50.173Z | INFO   | API HIT : [POST] /api/expense/v1/user/dailyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T07:58:01.001Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:58:10.874Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:58:11.113Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:58:12.173Z | INFO   | API HIT : [POST] /api/expense/v1/group/categoryExp | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:58:12.176Z | INFO   | API HIT : [POST] /api/expense/v1/group/monthlyExp | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:58:12.281Z | INFO   | API HIT : [POST] /api/expense/v1/group/dailyExp | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:58:15.418Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2026-03-30T07:58:15.725Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:58:32.332Z | INFO   | API HIT : [POST] /api/group/v1/edit | {"groupName":"104","groupDescription":"","groupCurrency":"INR","groupCategory":"Home","groupOwner":"ayushiadhikai14@gmail.com","groupMembers":["ayushiadhikai14@gmail.com","adhikariayushi7@gmail.com"],"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:58:37.981Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:58:38.322Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:58:38.467Z | INFO   | API HIT : [POST] /api/expense/v1/group/categoryExp | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:58:38.473Z | INFO   | API HIT : [POST] /api/expense/v1/group/monthlyExp | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T07:58:38.561Z | INFO   | API HIT : [POST] /api/expense/v1/group/dailyExp | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T08:03:45.664Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2026-03-30T08:03:45.800Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T08:03:55.220Z | INFO   | API HIT : [POST] /api/group/v1/edit | {"groupName":"104","groupDescription":"","groupCurrency":"INR","groupCategory":"Home","groupOwner":"ayushiadhikai14@gmail.com","groupMembers":["ayushiadhikai14@gmail.com","adhikariayushi7@gmail.com"],"id":"69ca235b8958a501d074664f"}
+2026-03-30T08:03:56.696Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T08:03:56.773Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T08:03:57.047Z | INFO   | API HIT : [POST] /api/expense/v1/group/categoryExp | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T08:03:57.051Z | INFO   | API HIT : [POST] /api/expense/v1/group/monthlyExp | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T08:03:57.444Z | INFO   | API HIT : [POST] /api/expense/v1/group/dailyExp | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T08:04:51.874Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T08:05:17.138Z | INFO   | API HIT : [POST] /api/expense/v1/add | {"expenseName":"perfume","expenseDescription":"","expenseAmount":300,"expenseCategory":"Entertainment","expenseDate":"2026-03-30T08:04:51.646Z","expenseMembers":["ayushiadhikai14@gmail.com","adhikariayushi7@gmail.com"],"expenseOwner":"ayushiadhikai14@gmail.com","groupId":"69ca235b8958a501d074664f","expenseType":"Cash"}
+2026-03-30T08:05:19.017Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T08:05:19.111Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T08:05:19.237Z | INFO   | API HIT : [POST] /api/expense/v1/group/categoryExp | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T08:05:19.246Z | INFO   | API HIT : [POST] /api/expense/v1/group/monthlyExp | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T08:05:19.393Z | INFO   | API HIT : [POST] /api/expense/v1/group/dailyExp | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T08:06:00.353Z | INFO   | API HIT : [POST] /api/users/v1/login | {"emailId":"adhikariayushi7@gmail.com","password":"ayushi@@004","remember":true}
+2026-03-30T08:06:00.405Z | ERROR  | URL : /api/users/v1/login | staus : 401 | message: Invalid email Id or Password* ! Error: Invalid email Id or Password* !
+    at exports.userLogin (/home/ayushi_hp/Downloads/SplitApp-main/components/user.js:98:23)
+2026-03-30T08:06:10.697Z | INFO   | API HIT : [POST] /api/users/v1/login | {"emailId":"adhikariayushi7@gmail.com","password":"ayushi@2004","remember":true}
+2026-03-30T08:06:10.892Z | ERROR  | URL : /api/users/v1/login | staus : 401 | message: Invalid email Id or Password* ! Error: Invalid email Id or Password* !
+    at exports.userLogin (/home/ayushi_hp/Downloads/SplitApp-main/components/user.js:98:23)
+2026-03-30T08:06:12.396Z | INFO   | API HIT : [POST] /api/users/v1/login | {"emailId":"adhikariayushi7@gmail.com","password":"ayushi@2004","remember":true}
+2026-03-30T08:06:12.529Z | ERROR  | URL : /api/users/v1/login | staus : 401 | message: Invalid email Id or Password* ! Error: Invalid email Id or Password* !
+    at exports.userLogin (/home/ayushi_hp/Downloads/SplitApp-main/components/user.js:98:23)
+2026-03-30T08:06:24.139Z | INFO   | API HIT : [POST] /api/users/v1/login | {"emailId":"ayushiadhikai14@gmail.com","password":"thankyuou","remember":true}
+2026-03-30T08:06:24.427Z | ERROR  | URL : /api/users/v1/login | staus : 401 | message: Invalid email Id or Password* ! Error: Invalid email Id or Password* !
+    at exports.userLogin (/home/ayushi_hp/Downloads/SplitApp-main/components/user.js:98:23)
+2026-03-30T08:06:34.199Z | INFO   | API HIT : [POST] /api/users/v1/login | {"emailId":"ayushiadhikai14@gmail.com","password":"ayushi@2004","remember":true}
+2026-03-30T08:06:34.974Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T08:06:35.054Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T08:06:35.351Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T08:06:35.354Z | INFO   | API HIT : [POST] /api/expense/v1/user/monthlyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T08:06:35.360Z | INFO   | API HIT : [POST] /api/expense/v1/user/categoryExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T08:06:35.363Z | INFO   | API HIT : [POST] /api/expense/v1/user/recent | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T08:06:35.366Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T08:06:35.496Z | INFO   | API HIT : [POST] /api/expense/v1/user/dailyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T08:06:41.238Z | INFO   | API HIT : [POST] /api/expense/v1/view | {"id":"69ca2ebdf2654b6c0a8b3a83"}
+2026-03-30T08:06:41.332Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca235b8958a501d074664f"}
+2026-03-30T08:06:49.090Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T08:06:49.409Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T08:06:49.862Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T08:06:49.864Z | INFO   | API HIT : [POST] /api/expense/v1/user/monthlyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T08:06:49.870Z | INFO   | API HIT : [POST] /api/expense/v1/user/categoryExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T08:06:49.875Z | INFO   | API HIT : [POST] /api/expense/v1/user/recent | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T08:06:49.877Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T08:06:50.033Z | INFO   | API HIT : [POST] /api/expense/v1/user/dailyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T08:07:29.904Z | INFO   | Server started in PORT | 3001
+2026-03-30T08:07:31.240Z | INFO   | DB Connection Established
+2026-03-30T08:08:06.922Z | INFO   | API HIT : [POST] /api/users/v1/login | {"emailId":"divyanka@gmail.com","password":"divyanka","remember":true}
+2026-03-30T08:08:07.018Z | ERROR  | URL : /api/users/v1/login | staus : 401 | message: Invalid email Id or Password ! Error: Invalid email Id or Password !
+    at exports.userLogin (/home/ayushi_hp/Downloads/SplitApp-main/components/user.js:90:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-03-30T08:08:17.000Z | INFO   | API HIT : [POST] /api/users/v1/register | {"firstName":"divyanka","lastName":"","emailId":"divyanka@gmail.com","password":"divyanka","remember":true}
+2026-03-30T08:08:17.376Z | INFO   | API HIT : [POST] /api/users/v1/login | {"firstName":"divyanka","lastName":"","emailId":"divyanka@gmail.com","password":"divyanka","remember":true}
+2026-03-30T08:08:18.328Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"divyanka@gmail.com"}
+2026-03-30T08:08:18.472Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2026-03-30T08:08:18.628Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca2f713f65b55129f54989","emailId":"divyanka@gmail.com","firstName":"divyanka","lastName":"","accessToken":"eyJhbGciOiJIUzI1NiJ9.ZGl2eWFua2FAZ21haWwuY29t.1wWwrzT6dRua-htLcy_gg_H-aP3Lvrmyt3wXGX_z1IE"}
+2026-03-30T08:08:22.784Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca2f713f65b55129f54989","emailId":"divyanka@gmail.com","firstName":"divyanka","lastName":"","accessToken":"eyJhbGciOiJIUzI1NiJ9.ZGl2eWFua2FAZ21haWwuY29t.1wWwrzT6dRua-htLcy_gg_H-aP3Lvrmyt3wXGX_z1IE"}
+2026-03-30T08:08:27.255Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2026-03-30T08:08:50.728Z | INFO   | API HIT : [POST] /api/group/v1/add | {"groupName":"104","groupDescription":"","groupCurrency":"INR","groupCategory":"Home","groupMembers":["divyanka@gmail.com","ayushiadhikai14@gmail.com"],"groupOwner":"divyanka@gmail.com"}
+2026-03-30T08:08:52.436Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:08:52.597Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:08:52.765Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2026-03-30T08:09:04.503Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T08:09:04.695Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T08:09:04.981Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T08:09:04.985Z | INFO   | API HIT : [POST] /api/expense/v1/user/monthlyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T08:09:04.991Z | INFO   | API HIT : [POST] /api/expense/v1/user/categoryExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T08:09:04.995Z | INFO   | API HIT : [POST] /api/expense/v1/user/recent | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T08:09:04.999Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T08:09:05.109Z | INFO   | API HIT : [POST] /api/expense/v1/user/dailyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T08:09:14.078Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:09:16.587Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:09:17.478Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2026-03-30T08:09:26.847Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:09:54.658Z | INFO   | API HIT : [POST] /api/expense/v1/add | {"expenseName":"lunch","expenseDescription":"","expenseAmount":2000,"expenseCategory":"Food & drink","expenseDate":"2026-03-28T08:09:26.000Z","expenseMembers":["divyanka@gmail.com","ayushiadhikai14@gmail.com"],"expenseOwner":"ayushiadhikai14@gmail.com","groupId":"69ca2f923f65b55129f54992","expenseType":"Cash"}
+2026-03-30T08:09:56.332Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:09:56.608Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:09:56.887Z | INFO   | API HIT : [POST] /api/expense/v1/group/categoryExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:09:56.889Z | INFO   | API HIT : [POST] /api/expense/v1/group/monthlyExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:09:57.016Z | INFO   | API HIT : [POST] /api/expense/v1/group/dailyExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:10:18.727Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:10:18.887Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:10:19.006Z | INFO   | API HIT : [POST] /api/expense/v1/group/categoryExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:10:19.010Z | INFO   | API HIT : [POST] /api/expense/v1/group/monthlyExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:10:19.146Z | INFO   | API HIT : [POST] /api/expense/v1/group/dailyExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:43:18.181Z | INFO   | API HIT : [POST] /api/expense/v1/group/categoryExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:43:18.195Z | INFO   | API HIT : [POST] /api/expense/v1/group/categoryExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:43:18.198Z | INFO   | API HIT : [POST] /api/expense/v1/group/monthlyExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:43:18.199Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:43:18.207Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:43:18.210Z | INFO   | API HIT : [POST] /api/expense/v1/group/monthlyExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:43:21.873Z | INFO   | API HIT : [POST] /api/expense/v1/group/dailyExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:43:21.878Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:43:21.983Z | INFO   | API HIT : [POST] /api/expense/v1/group/categoryExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:43:21.987Z | INFO   | API HIT : [POST] /api/expense/v1/group/monthlyExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:43:22.054Z | INFO   | API HIT : [POST] /api/expense/v1/group/dailyExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:43:22.119Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:43:22.124Z | INFO   | API HIT : [POST] /api/expense/v1/group/dailyExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:43:22.230Z | INFO   | API HIT : [POST] /api/expense/v1/group/categoryExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:43:22.234Z | INFO   | API HIT : [POST] /api/expense/v1/group/monthlyExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:43:22.304Z | INFO   | API HIT : [POST] /api/expense/v1/group/dailyExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:44:20.375Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:44:20.391Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:44:20.464Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:44:20.475Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:44:20.613Z | INFO   | API HIT : [POST] /api/expense/v1/group/categoryExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:44:20.621Z | INFO   | API HIT : [POST] /api/expense/v1/group/monthlyExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:44:20.689Z | INFO   | API HIT : [POST] /api/expense/v1/group/categoryExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:44:20.695Z | INFO   | API HIT : [POST] /api/expense/v1/group/monthlyExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:44:20.715Z | INFO   | API HIT : [POST] /api/expense/v1/group/dailyExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T08:44:20.774Z | INFO   | API HIT : [POST] /api/expense/v1/group/dailyExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T13:46:44.082Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T13:47:03.549Z | INFO   | Server started in PORT | 3001
+2026-03-30T13:47:03.555Z | ERROR  | DB Connection Fail | Error: querySrv ESERVFAIL _mongodb._tcp.cluster0.zannzql.mongodb.net
+    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/callback_resolver:45:19)
+2026-03-30T13:49:39.175Z | INFO   | Server started in PORT | 3001
+2026-03-30T13:50:10.140Z | ERROR  | DB Connection Fail | MongooseServerSelectionError: 4008B7E82E7F0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1605:SSL alert number 80
+
+    at Connection.openUri (/home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/connection.js:819:32)
+    at /home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/index.js:377:10
+    at /home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/helpers/promiseOrCallback.js:32:5
+    at new Promise (<anonymous>)
+    at promiseOrCallback (/home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/helpers/promiseOrCallback.js:31:10)
+    at Mongoose._promiseOrCallback (/home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/index.js:1220:10)
+    at Mongoose.connect (/home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/index.js:376:20)
+    at Object.<anonymous> (/home/ayushi_hp/Downloads/SplitApp-main/model/schema.js:4:10)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+2026-03-30T13:51:06.098Z | INFO   | API HIT : [GET] /main.5b8a1d956c2f79d2ef3d.hot-update.json | {}
+2026-03-30T13:51:06.099Z | ERROR  | [Invalid Route] /main.5b8a1d956c2f79d2ef3d.hot-update.json
+2026-03-30T13:51:07.219Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T13:51:26.921Z | INFO   | Server started in PORT | 3001
+2026-03-30T13:51:44.150Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2026-03-30T13:51:57.439Z | ERROR  | DB Connection Fail | MongooseServerSelectionError: 40583771947F0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1605:SSL alert number 80
+
+    at Connection.openUri (/home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/connection.js:819:32)
+    at /home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/index.js:377:10
+    at /home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/helpers/promiseOrCallback.js:32:5
+    at new Promise (<anonymous>)
+    at promiseOrCallback (/home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/helpers/promiseOrCallback.js:31:10)
+    at Mongoose._promiseOrCallback (/home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/index.js:1220:10)
+    at Mongoose.connect (/home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/index.js:376:20)
+    at Object.<anonymous> (/home/ayushi_hp/Downloads/SplitApp-main/model/schema.js:4:10)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+2026-03-30T15:20:40.944Z | INFO   | Server started in PORT | 3001
+2026-03-30T15:21:13.176Z | ERROR  | DB Connection Fail | MongooseServerSelectionError: 40082F1E0D7F0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1605:SSL alert number 80
+
+    at Connection.openUri (/home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/connection.js:819:32)
+    at /home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/index.js:377:10
+    at /home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/helpers/promiseOrCallback.js:32:5
+    at new Promise (<anonymous>)
+    at promiseOrCallback (/home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/helpers/promiseOrCallback.js:31:10)
+    at Mongoose._promiseOrCallback (/home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/index.js:1220:10)
+    at Mongoose.connect (/home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/index.js:376:20)
+    at Object.<anonymous> (/home/ayushi_hp/Downloads/FairShare/model/schema.js:4:10)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+2026-03-30T15:21:27.643Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:23:38.675Z | INFO   | Server started in PORT | 3001
+2026-03-30T15:23:41.260Z | INFO   | DB Connection Established
+2026-03-30T15:23:51.431Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:23:51.567Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T15:23:51.857Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T15:23:51.863Z | INFO   | API HIT : [POST] /api/expense/v1/user/monthlyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:23:51.867Z | INFO   | API HIT : [POST] /api/expense/v1/user/categoryExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:23:51.894Z | INFO   | API HIT : [POST] /api/expense/v1/user/recent | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:23:51.902Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T15:23:51.944Z | INFO   | API HIT : [POST] /api/expense/v1/user/dailyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:23:57.838Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T15:24:15.834Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T15:24:16.064Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T15:24:16.313Z | INFO   | API HIT : [POST] /api/expense/v1/group/categoryExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T15:24:16.318Z | INFO   | API HIT : [POST] /api/expense/v1/group/monthlyExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T15:24:16.537Z | INFO   | API HIT : [POST] /api/expense/v1/group/dailyExp | {"id":"69ca2f923f65b55129f54992"}
+2026-03-30T15:24:22.658Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:24:22.798Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T15:24:23.429Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T15:24:23.432Z | INFO   | API HIT : [POST] /api/expense/v1/user/monthlyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:24:23.438Z | INFO   | API HIT : [POST] /api/expense/v1/user/categoryExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:24:23.441Z | INFO   | API HIT : [POST] /api/expense/v1/user/recent | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:24:23.445Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T15:24:23.496Z | INFO   | API HIT : [POST] /api/expense/v1/user/dailyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:24:26.732Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2026-03-30T15:24:29.978Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T15:24:37.308Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2026-03-30T15:24:56.148Z | INFO   | API HIT : [POST] /api/group/v1/add | {"groupName":"Mukteshwar","groupDescription":"","groupCurrency":"INR","groupCategory":"Trip","groupMembers":["ayushiadhikai14@gmail.com"],"groupOwner":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:24:57.380Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca95c8dc5fab3e794ff649"}
+2026-03-30T15:24:57.661Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"69ca95c8dc5fab3e794ff649"}
+2026-03-30T15:24:57.775Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2026-03-30T15:25:05.502Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:25:06.108Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T15:25:06.477Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T15:25:06.480Z | INFO   | API HIT : [POST] /api/expense/v1/user/monthlyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:25:06.491Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T15:25:06.493Z | INFO   | API HIT : [POST] /api/expense/v1/user/recent | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:25:06.495Z | INFO   | API HIT : [POST] /api/expense/v1/user/categoryExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:25:06.595Z | INFO   | API HIT : [POST] /api/expense/v1/user/dailyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:29:08.012Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:29:08.280Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T15:29:08.765Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T15:29:08.767Z | INFO   | API HIT : [POST] /api/expense/v1/user/monthlyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:29:08.777Z | INFO   | API HIT : [POST] /api/expense/v1/user/categoryExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:29:08.779Z | INFO   | API HIT : [POST] /api/expense/v1/user/recent | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:29:08.782Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T15:29:08.981Z | INFO   | API HIT : [POST] /api/expense/v1/user/dailyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:30:47.646Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:30:47.728Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T15:30:47.900Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T15:30:47.912Z | INFO   | API HIT : [POST] /api/expense/v1/user/monthlyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:30:47.914Z | INFO   | API HIT : [POST] /api/expense/v1/user/categoryExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:30:47.916Z | INFO   | API HIT : [POST] /api/expense/v1/user/recent | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:30:47.917Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T15:30:48.022Z | INFO   | API HIT : [POST] /api/expense/v1/user/dailyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:31:21.178Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:31:22.210Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T15:31:23.197Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T15:31:23.200Z | INFO   | API HIT : [POST] /api/expense/v1/user/monthlyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:31:23.202Z | INFO   | API HIT : [POST] /api/expense/v1/user/categoryExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:31:23.205Z | INFO   | API HIT : [POST] /api/expense/v1/user/recent | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-30T15:31:23.210Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-30T15:31:23.675Z | INFO   | API HIT : [POST] /api/expense/v1/user/dailyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-31T06:01:36.602Z | INFO   | Server started in PORT | 3001
+2026-03-31T06:01:40.381Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-31T06:01:45.007Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-31T06:01:46.119Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2026-03-31T06:01:46.851Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-31T06:01:55.014Z | ERROR  | URL : /api/group/v1/user | staus : undefined | message: Operation `users.findOne()` buffering timed out after 10000ms
+2026-03-31T06:02:07.153Z | ERROR  | DB Connection Fail | MongooseServerSelectionError: 403824F3F77F0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1605:SSL alert number 80
+
+    at Connection.openUri (/home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/connection.js:819:32)
+    at /home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/index.js:377:10
+    at /home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/helpers/promiseOrCallback.js:32:5
+    at new Promise (<anonymous>)
+    at promiseOrCallback (/home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/helpers/promiseOrCallback.js:31:10)
+    at Mongoose._promiseOrCallback (/home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/index.js:1220:10)
+    at Mongoose.connect (/home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/index.js:376:20)
+    at Object.<anonymous> (/home/ayushi_hp/Downloads/FairShare/model/schema.js:4:10)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+2026-03-31T06:03:11.055Z | INFO   | Server started in PORT | 3001
+2026-03-31T06:03:13.520Z | INFO   | DB Connection Established
+2026-03-31T06:03:26.838Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-31T06:03:27.039Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-31T06:03:27.392Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-31T06:03:27.395Z | INFO   | API HIT : [POST] /api/expense/v1/user/monthlyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-31T06:03:27.399Z | INFO   | API HIT : [POST] /api/expense/v1/user/categoryExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-31T06:03:27.402Z | INFO   | API HIT : [POST] /api/expense/v1/user/recent | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-31T06:03:27.407Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-31T06:03:27.591Z | INFO   | API HIT : [POST] /api/expense/v1/user/dailyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-31T06:03:37.746Z | INFO   | API HIT : [POST] /api/expense/v1/view | {"id":"69ca2fd33f65b55129f549ab"}
+2026-03-31T06:03:38.203Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"69ca2f923f65b55129f54992"}
+2026-03-31T06:03:50.902Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-31T06:03:51.150Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-31T06:03:51.421Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-31T06:03:51.426Z | INFO   | API HIT : [POST] /api/expense/v1/user/monthlyExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-31T06:03:51.429Z | INFO   | API HIT : [POST] /api/expense/v1/user/categoryExp | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-31T06:03:51.433Z | INFO   | API HIT : [POST] /api/expense/v1/user/recent | {"user":"ayushiadhikai14@gmail.com"}
+2026-03-31T06:03:51.437Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"69ca233d8958a501d0746646","emailId":"ayushiadhikai14@gmail.com","firstName":"ayushi","lastName":"adhikari","accessToken":"eyJhbGciOiJIUzI1NiJ9.YXl1c2hpYWRoaWthaTE0QGdtYWlsLmNvbQ.cmV3JoVt9jq8St5UrCel5_Q9WXmwTgPRqLFg4EmLmeI"}
+2026-03-31T06:03:51.572Z | INFO   | API HIT : [POST] /api/expense/v1/user/dailyExp | {"user":"ayushiadhikai14@gmail.com"}

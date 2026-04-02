@@ -1,0 +1,81 @@
+2026-03-30T07:15:48.800Z | ERROR  | URL : /api/users/v1/login | staus : 401 | message: Invalid email Id or Password ! Error: Invalid email Id or Password !
+    at exports.userLogin (/home/ayushi_hp/Downloads/SplitApp-main/components/user.js:66:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-03-30T07:16:14.498Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2026-03-30T07:16:44.853Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2026-03-30T07:17:09.632Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2026-03-30T07:17:23.766Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2026-03-30T07:17:40.454Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2026-03-30T07:17:41.739Z | ERROR  | URL : /api/expense/v1/user/recent | staus : 400 | message: No expense present for the user
+2026-03-30T07:17:58.683Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2026-03-30T07:17:59.361Z | ERROR  | URL : /api/expense/v1/user/recent | staus : 400 | message: No expense present for the user
+2026-03-30T07:18:05.575Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2026-03-30T07:46:36.400Z | ERROR  | URL : /api/group/v1/edit | staus : 400 | message: Invalid member id
+2026-03-30T07:57:45.629Z | ERROR  | [Invalid Route] /main.7bfcb87e7fe252408bb7.hot-update.json
+2026-03-30T08:06:00.405Z | ERROR  | URL : /api/users/v1/login | staus : 401 | message: Invalid email Id or Password* ! Error: Invalid email Id or Password* !
+    at exports.userLogin (/home/ayushi_hp/Downloads/SplitApp-main/components/user.js:98:23)
+2026-03-30T08:06:10.892Z | ERROR  | URL : /api/users/v1/login | staus : 401 | message: Invalid email Id or Password* ! Error: Invalid email Id or Password* !
+    at exports.userLogin (/home/ayushi_hp/Downloads/SplitApp-main/components/user.js:98:23)
+2026-03-30T08:06:12.529Z | ERROR  | URL : /api/users/v1/login | staus : 401 | message: Invalid email Id or Password* ! Error: Invalid email Id or Password* !
+    at exports.userLogin (/home/ayushi_hp/Downloads/SplitApp-main/components/user.js:98:23)
+2026-03-30T08:06:24.427Z | ERROR  | URL : /api/users/v1/login | staus : 401 | message: Invalid email Id or Password* ! Error: Invalid email Id or Password* !
+    at exports.userLogin (/home/ayushi_hp/Downloads/SplitApp-main/components/user.js:98:23)
+2026-03-30T08:08:07.018Z | ERROR  | URL : /api/users/v1/login | staus : 401 | message: Invalid email Id or Password ! Error: Invalid email Id or Password !
+    at exports.userLogin (/home/ayushi_hp/Downloads/SplitApp-main/components/user.js:90:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-03-30T08:08:18.472Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2026-03-30T08:08:52.765Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2026-03-30T08:09:17.478Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2026-03-30T13:47:03.555Z | ERROR  | DB Connection Fail | Error: querySrv ESERVFAIL _mongodb._tcp.cluster0.zannzql.mongodb.net
+    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/callback_resolver:45:19)
+2026-03-30T13:50:10.140Z | ERROR  | DB Connection Fail | MongooseServerSelectionError: 4008B7E82E7F0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1605:SSL alert number 80
+
+    at Connection.openUri (/home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/connection.js:819:32)
+    at /home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/index.js:377:10
+    at /home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/helpers/promiseOrCallback.js:32:5
+    at new Promise (<anonymous>)
+    at promiseOrCallback (/home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/helpers/promiseOrCallback.js:31:10)
+    at Mongoose._promiseOrCallback (/home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/index.js:1220:10)
+    at Mongoose.connect (/home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/index.js:376:20)
+    at Object.<anonymous> (/home/ayushi_hp/Downloads/SplitApp-main/model/schema.js:4:10)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+2026-03-30T13:51:06.099Z | ERROR  | [Invalid Route] /main.5b8a1d956c2f79d2ef3d.hot-update.json
+2026-03-30T13:51:57.439Z | ERROR  | DB Connection Fail | MongooseServerSelectionError: 40583771947F0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1605:SSL alert number 80
+
+    at Connection.openUri (/home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/connection.js:819:32)
+    at /home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/index.js:377:10
+    at /home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/helpers/promiseOrCallback.js:32:5
+    at new Promise (<anonymous>)
+    at promiseOrCallback (/home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/helpers/promiseOrCallback.js:31:10)
+    at Mongoose._promiseOrCallback (/home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/index.js:1220:10)
+    at Mongoose.connect (/home/ayushi_hp/Downloads/SplitApp-main/node_modules/mongoose/lib/index.js:376:20)
+    at Object.<anonymous> (/home/ayushi_hp/Downloads/SplitApp-main/model/schema.js:4:10)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+2026-03-30T15:21:13.176Z | ERROR  | DB Connection Fail | MongooseServerSelectionError: 40082F1E0D7F0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1605:SSL alert number 80
+
+    at Connection.openUri (/home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/connection.js:819:32)
+    at /home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/index.js:377:10
+    at /home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/helpers/promiseOrCallback.js:32:5
+    at new Promise (<anonymous>)
+    at promiseOrCallback (/home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/helpers/promiseOrCallback.js:31:10)
+    at Mongoose._promiseOrCallback (/home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/index.js:1220:10)
+    at Mongoose.connect (/home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/index.js:376:20)
+    at Object.<anonymous> (/home/ayushi_hp/Downloads/FairShare/model/schema.js:4:10)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+2026-03-30T15:24:57.775Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2026-03-31T06:01:55.014Z | ERROR  | URL : /api/group/v1/user | staus : undefined | message: Operation `users.findOne()` buffering timed out after 10000ms
+2026-03-31T06:02:07.153Z | ERROR  | DB Connection Fail | MongooseServerSelectionError: 403824F3F77F0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1605:SSL alert number 80
+
+    at Connection.openUri (/home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/connection.js:819:32)
+    at /home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/index.js:377:10
+    at /home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/helpers/promiseOrCallback.js:32:5
+    at new Promise (<anonymous>)
+    at promiseOrCallback (/home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/helpers/promiseOrCallback.js:31:10)
+    at Mongoose._promiseOrCallback (/home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/index.js:1220:10)
+    at Mongoose.connect (/home/ayushi_hp/Downloads/FairShare/node_modules/mongoose/lib/index.js:376:20)
+    at Object.<anonymous> (/home/ayushi_hp/Downloads/FairShare/model/schema.js:4:10)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
